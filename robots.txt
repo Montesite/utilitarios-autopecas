@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.utilitariosautopecas.com.br/sitemap.xml
+Sitemap: https://utilitariosautopecas.com.br/sitemap.xml
